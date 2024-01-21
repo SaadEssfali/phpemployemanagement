@@ -1,0 +1,101 @@
+body {
+  background-color: #161A30; /* Dark background color */
+  font-family: "Roboto", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+header .header {
+  background-color: #34495e; /* Header background color */
+  height: 60px; /* Adjusted header height */
+  padding: 10px 20px; /* Added padding for header */
+  display: flex;
+  align-items: center;
+}
+
+header a img {
+  width: 134px;
+}
+
+.login-page {
+  width: 360px;
+  padding: 8% 0 0;
+  margin: auto;
+}
+
+.login-page .form .login {
+  margin-top: -31px;
+  margin-bottom: 26px;
+}
+
+.form {
+  position: relative;
+  z-index: 1;
+  background: #ecf0f1; /* Form background color */
+  max-width: 360px;
+  margin: 0 auto 100px;
+  padding: 45px;
+  text-align: center;
+  box-shadow: 0 0 20px 0 rgba(0, 0, 0, 0.2), 0 5px 5px 0 rgba(0, 0, 0, 0.24);
+  border-radius: 10px; /* Rounded corners for the form */
+}
+
+.form input {
+  font-family: "Roboto", sans-serif;
+  outline: 0;
+  background: #bdc3c7; /* Input background color */
+  width: 100%;
+  border: 0;
+  margin: 0 0 15px;
+  padding: 15px;
+  box-sizing: border-box;
+  font-size: 14px;
+  border-radius: 5px; /* Rounded corners for the input fields */
+}
+
+.form button {
+  font-family: "Roboto", sans-serif;
+  text-transform: uppercase;
+  outline: 0;
+  background-color: #3498db; /* Button background color */
+  color: #ffffff; /* Button text color */
+  width: 100%;
+  border: 0;
+  padding: 15px;
+  font-size: 14px;
+  border-radius: 5px; /* Rounded corners for the button */
+  cursor: pointer;
+  transition: background-color 0.3s ease; /* Smooth transition for button color */
+}
+
+.form button:hover {
+  background-color: #2980b9; /* Button color on hover */
+}
+
+.form .message {
+  margin: 15px 0 0;
+  color: #95a5a6; /* Message text color */
+  font-size: 12px;
+}
+
+.form .message a {
+  color: #27ae60; /* Link color */
+  text-decoration: none;
+}
+
+.container {
+  position: relative;
+  z-index: 1;
+  max-width: 360px; /* Adjusted max-width to match the form's width */
+  margin: 10px auto; /* Center the container horizontally and add top margin */
+}
+
+#Title {
+  text-align: center; /* Center the text */
+  color: #ffffff; /* Text color */
+  font-size: 36px; /* Adjust the font size as needed */
+  margin-top: 5px;
+  padding-top: 1%;
+  padding-bottom: 0%;
+  padding-left: 0%; /* Add margin to vertically center the text */
+}
