@@ -93,3 +93,93 @@ body {
 .menu-toggle:checked + .container .sidebar h2 {
     display: inline;
 }
+.content {
+    margin-left: 70px; /* Adjust this margin to match the width of your sidebar */
+}
+
+.sidebar {
+    width: 70px; /* Adjust the width of the sidebar */
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    table-layout: fixed;
+}
+
+th, td {
+    border-bottom: 1px solid #ddd; /* Add border only at the bottom to separate rows */
+    padding: 8px;
+    text-align: left;
+    white-space: nowrap; /* Prevent text wrapping in cells */
+    overflow: hidden; /* Hide overflow */
+    text-overflow: ellipsis; /* Display ellipsis for overflowed text */
+}
+
+th {
+    background-color: #f2f2f2;
+}
+.textbox-container {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.textbox {
+    flex: 1;
+    margin-right: 10px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    table-layout: fixed;
+    margin-top: 20px;
+}
+
+th, td {
+    border-bottom: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+th {
+    background-color: #f2f2f2;
+}
+
+#user-form {
+    max-width: 400px;
+    margin-bottom: 20px;
+}
+
+#edit-user-btn,
+#add-user-btn {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#edit-user-btn {
+    background-color: #3498db;
+}
