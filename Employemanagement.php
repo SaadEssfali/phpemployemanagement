@@ -1,3 +1,4 @@
+<?php include("tabledata.php")?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -24,7 +25,7 @@
         </div>
         <div class="content">
             <!-- Text boxes above the table -->
-            <form id="user-form">
+            <form id="user-form" action="process.php" method="GET">
             <label for="employee-id">Employee ID:</label>
             <input type="text" id="employee-id" name="employee-id" readonly>
 
@@ -40,7 +41,7 @@
             <!-- Add more input fields for other user information -->
 
             <!-- Add a single "Save" button -->
-            <button type="button" id="save-user-btn">Save</button>
+            <button type="submit" id="save-user-btn">Save</button>
         </form>
         <script src="scripts.js"></script>
             <!-- Table to display employee data -->
@@ -59,46 +60,8 @@
                 </thead>
                 <tbody>
                     <?php
-                    include("Connexion.php");
-                    // Assuming you already have a valid database connection
-
-                    // SQL query to retrieve employee data
-                    $sql = "select employee_id,email,first_name,last_name,department_name,position_name from employees e inner join departments d on e.department_id=d.department_id inner join positions p on e.position_id=p.position_id
-                    ";
-                    $result = mysqli_query($connexion, $sql);
-
-                   
-                    if (mysqli_num_rows($result) > 0) {
-                        // Output data of each row
-                        while ($row = mysqli_fetch_assoc($result)) {
-                            $employeeId = $row['employee_id'];
-                            $firstName = $row['first_name'];
-                            $lastName = $row['last_name'];
-                            $email = $row['email'];
                     
-                            $html = sprintf("<tr>
-                                                <td>%s</td>
-                                                <td>%s</td>
-                                                <td>%s</td>
-                                                <td>%s</td>
-                                                <td>%s</td>
-                                                <td>%s</td>
-                                                <td><button onclick=\"modifyForm('%s','%s','%s','%s')\">Modify</button></td>
-                                                <td><button style='background-color: red;'>Supprimer</button></td>
-                                            </tr>",
-                                            $employeeId, $firstName, $lastName, $email,
-                                            $row['department_name'], $row['position_name'],
-                                            $employeeId, $firstName, $lastName, $email);
-                    
-                            echo $html;
-                        }
-                    }
-                    else {
-                        echo "<tr><td colspan='5'>No data found</td></tr>";
-                    }
-
-                    // Close the database connection
-                    mysqli_close($connexion);
+                    echo  tabledata();
                     ?>
                 </tbody>
             </table>
