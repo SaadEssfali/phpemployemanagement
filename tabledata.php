@@ -5,8 +5,8 @@
 
                     function tabledata(){
                         global $connexion;
-                    $sql = "select employee_id,email,first_name,last_name,department_name,position_name from employees e inner join departments d on e.department_id=d.department_id inner join positions p on e.position_id=p.position_id
-                    ";
+                    $sql = "SELECT employee_id, email, first_name, last_name, department_name, position_name FROM employees e LEFT JOIN departments d ON e.department_id=d.department_id LEFT JOIN positions p ON e.position_id=p.position_id";
+
                     $result = mysqli_query($connexion, $sql);
 
                    
@@ -17,6 +17,8 @@
                             $firstName = $row['first_name'];
                             $lastName = $row['last_name'];
                             $email = $row['email'];
+                            $departmentName = isset($row['department_name']) ?$row['department_name']: 'N/A'; 
+                            $positionName = isset($row['position_name']) ?$row['position_name']: 'N/A';
                     
                             $html = sprintf("<tr>
                                                 <td>%s</td>
@@ -29,7 +31,7 @@
                                                 <td><button style='background-color: red;'>Supprimer</button></td>
                                             </tr>",
                                             $employeeId, $firstName, $lastName, $email,
-                                            $row['department_name'], $row['position_name'],
+                                            $departmentName, $positionName,
                                             $employeeId, $firstName, $lastName, $email);
                     
                             echo $html;
