@@ -10,7 +10,7 @@ $connexion = mysqli_connect($serveur, $utilisateur, $motDePasse, $baseDeDonnees,
 if (!$connexion) {
     die("La connexion a échoué : " . mysqli_connect_error());
 } else {
-    echo "Connexion réussie! a " . $baseDeDonnees;
+  //  echo "Connexion réussie! a " . $baseDeDonnees;
 }
 
 
