@@ -1,8 +1,9 @@
-function modifyForm(id,firstname,lastname, email) {
+function modifyForm(id,firstname,lastname, email,department) {
     document.getElementById('employee-id').value = id;
     document.getElementById('first-name').value = firstname;
     document.getElementById('last-name').value = lastname;
     document.getElementById('email').value = email;
+    
 }
 
 /*<label for="employee-id">Employee ID:</label>
