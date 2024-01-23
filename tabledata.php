@@ -6,7 +6,7 @@
 
                     function tabledata(){
                         global $connexion;
-                    $sql = "SELECT employee_id, email, first_name, last_name, department_name, position_name FROM employees e LEFT JOIN departments d ON e.department_id=d.department_id LEFT JOIN positions p ON e.position_id=p.position_id";
+                    $sql = "SELECT employee_id, email, first_name, last_name, department_name, d.department_id,position_name FROM employees e LEFT JOIN departments d ON e.department_id=d.department_id LEFT JOIN positions p ON e.position_id=p.position_id";
 
                     $result = mysqli_query($connexion, $sql);
 
@@ -20,6 +20,7 @@
                             $email = $row['email'];
                             $departmentName = isset($row['department_name']) ?$row['department_name']: 'N/A'; 
                             $positionName = isset($row['position_name']) ?$row['position_name']: 'N/A';
+                            $departmentId = $row['department_id']; 
                     
                             $html = sprintf("<tr>
                             <td>%s</td>
@@ -28,12 +29,12 @@
                             <td>%s</td>
                             <td>%s</td>
                             <td>%s</td>
-                            <td><button onclick=\"modifyForm(%d, '%s', '%s', '%s')\" style='background-color: green; color: white; padding: 5px 10px; border: none; cursor: pointer; border-radius: 4px;'>Modify</button></td>
+                            <td><button onclick=\"modifyForm(%d, '%s', '%s', '%s', '%d')\" style='background-color: green; color: white; padding: 5px 10px; border: none; cursor: pointer; border-radius: 4px;'>Modify</button></td>
                             <td><a href=\"process.php?action=deleteRecord&id=%s\" style='background-color: red; color: white; padding: 5px 10px; text-decoration: none; border-radius: 4px;'>Supprimer</a></td>
                         </tr>",
                         $employeeId, $firstName, $lastName, $email,
                         $departmentName, $positionName,
-                        $employeeId, $firstName, $lastName, $email, $employeeId);
+                        $employeeId, $firstName, $lastName, $email,$departmentId , $employeeId);
                         
                         echo $html;
                         

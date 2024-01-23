@@ -1,10 +1,17 @@
-function modifyForm(id,firstname,lastname, email,department) {
+function modifyForm(id, firstname, lastname, email, departmentid,departmentname) {
+    console.log("Calling modifyForm with:", id, firstname, lastname, email, departmentid);
+
     document.getElementById('employee-id').value = id;
     document.getElementById('first-name').value = firstname;
     document.getElementById('last-name').value = lastname;
     document.getElementById('email').value = email;
-    
+
+  document.getElementById('department').value =departmentid ;
+  document.getElementById('department').Text = departmentname;
+
+ 
 }
+
 
 /*<label for="employee-id">Employee ID:</label>
 <input type="text" id="employee-id" name="employee-id" readonly>

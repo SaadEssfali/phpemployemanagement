@@ -7,8 +7,8 @@
     <title>Employee Management</title>
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha384-Zz5nF0X7P5SbqGxZq0QZlPXkvyoAUJw4nHJ/CZaWKNAeOz8SO8NL3i1lktQ61jX1" crossorigin="anonymous">
-    <link rel="stylesheet" href="Employemanage.css">
-    <link rel="stylesheet" href="employemanage2.css">
+    <link rel="stylesheet" href="styles/Employemanage.css">
+    <link rel="stylesheet" href="styles/employemanage2.css">
    
 </head>
 <body>

@@ -5,7 +5,7 @@ include("Connexion.php");
 <!DOCTYPE html>
 <html>
 <head>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="styles/style.css">
 <title> CSS Login Screen Tutorial </title>
 </head>
 <body>
