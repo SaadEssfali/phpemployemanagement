@@ -9,14 +9,35 @@ $department = $_GET['department'];
 
 
 
+$query1_success = false;
+$query2_success = false;
+ $query3_success = false;
 if ($employeid != null) {
     $query2 = "UPDATE employees SET first_name='$firstname', last_name='$last_name', email='$email', department_id='$department' WHERE employee_id=$employeid";
-    mysqli_query($connexion, $query2);
+    $query2_success = mysqli_query($connexion, $query2);
 } else {
     $query1 = "INSERT INTO employees (first_name, last_name, email, department_id) VALUES ('$firstname', '$last_name', '$email', '$department')";
-    mysqli_query($connexion, $query1);
+    $query1_success = mysqli_query($connexion, $query1);
+  
 }
 
-header("Location: Employemanagement.php");
-exit();
+function deleteRecord($employeid){
+    global $connexion;
+    global  $query3_success; 
+    $query3 ="DELETE FROM employees WHERE employee_id=$employeid";
+     $query3_success = mysqli_query($connexion, $query3);
+}
+if (isset($_GET['action']) && $_GET['action'] == 'deleteRecord' && isset($_GET['id'])) {
+    $employeeIdToDelete = $_GET['id'];
+
+    
+    deleteRecord($employeeIdToDelete);
+   
+}
+if ($employeid != null || $query1_success || $query2_success || $query3_success) {
+    header("Location: Employemanagement.php");
+    exit();
+}
+
+
 ?>

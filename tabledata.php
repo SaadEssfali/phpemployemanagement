@@ -1,4 +1,5 @@
 <?php include("Connexion.php");
+        include("process.php");
                     // Assuming you already have a valid database connection
 
                     // SQL query to retrieve employee data
@@ -21,21 +22,21 @@
                             $positionName = isset($row['position_name']) ?$row['position_name']: 'N/A';
                     
                             $html = sprintf("<tr>
-                    <td>%s</td>
-                    <td>%s</td>
-                    <td>%s</td>
-                    <td>%s</td>
-                    <td>%s</td>
-                    <td>%s</td>
-                    <td><button onclick=\"modifyForm(%d,'%s','%s','%s',)\" style=\"background-color: green; color: white; padding: 5px 10px; border: none; cursor: pointer;\">Modify</button></td>
-                    <td><button style='background-color: red;'>Supprimer</button></td>
-                </tr>",
-                $employeeId, $firstName, $lastName, $email,
-                $departmentName, $positionName,
-                $employeeId, $firstName, $lastName, $email);
-
-
-echo $html;
+                            <td>%s</td>
+                            <td>%s</td>
+                            <td>%s</td>
+                            <td>%s</td>
+                            <td>%s</td>
+                            <td>%s</td>
+                            <td><button onclick=\"modifyForm(%d, '%s', '%s', '%s')\" style='background-color: green; color: white; padding: 5px 10px; border: none; cursor: pointer; border-radius: 4px;'>Modify</button></td>
+                            <td><a href=\"process.php?action=deleteRecord&id=%s\" style='background-color: red; color: white; padding: 5px 10px; text-decoration: none; border-radius: 4px;'>Supprimer</a></td>
+                        </tr>",
+                        $employeeId, $firstName, $lastName, $email,
+                        $departmentName, $positionName,
+                        $employeeId, $firstName, $lastName, $email, $employeeId);
+                        
+                        echo $html;
+                        
 
                         }
                     }
