@@ -1,4 +1,4 @@
-function modifyForm(id, firstname, lastname, email, departmentid,departmentname) {
+function modifyForm(id, firstname, lastname, email, departmentid) {
     console.log("Calling modifyForm with:", id, firstname, lastname, email, departmentid);
 
     document.getElementById('employee-id').value = id;
@@ -7,7 +7,7 @@ function modifyForm(id, firstname, lastname, email, departmentid,departmentname)
     document.getElementById('email').value = email;
 
   document.getElementById('department').value =departmentid ;
-  document.getElementById('department').Text = departmentname;
+  document.getElementById('department').Text ;
 
  
 }
