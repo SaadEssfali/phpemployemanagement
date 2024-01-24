@@ -97,7 +97,7 @@
                                                     <td>%s</td>
                                                     <td>%s</td>
                                                     <td><button onclick=\"modifyForm3(%d,'%s',%d,'%s')\"  style='background-color: green; color: white; padding: 5px 10px; border: none; cursor: pointer; border-radius: 4px;'>Modify</button></td>
-                                                    <td><a href=\"salarieprocess.php?action=delete&id=%s\" style='background-color: red; color: white; padding: 5px 10px; text-decoration: none; border-radius: 4px;'>Supprimer</a></td>
+                                                    <td><a href=\"salarieprocess.php?action=delete&id=%d\" style='background-color: red; color: white; padding: 5px 10px; text-decoration: none; border-radius: 4px;'>Supprimer</a></td>
                                                 </tr>",
                                                 $salaryid, $Name, $salaire, $date, $salaryid, $Name, $salaire, $date, $salaryid);
                     
