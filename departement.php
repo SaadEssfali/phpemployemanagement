@@ -1,4 +1,6 @@
-<?php include("tabledata.php")?>
+<?php include("tabledata.php")
+
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -22,7 +24,7 @@
                 <li><a href="main.php"><i class="fas fa-home"></i><span class="menu-text">Dashboard</span></a></li>
                 <li><a href="Employemanagement.php"><i class="fas fa-users"></i><span class="menu-text">Employees</span></a></li>
                 <li><a href="departement.php"><i class="fas fa-building"></i><span class="menu-text">Departments</span></a></li>
-                <li><a href="#"><i class="fas fa-money-bill"></i><span class="menu-text">Salaries</span></a></li>
+                <li><a href="salaries.php"><i class="fas fa-money-bill"></i><span class="menu-text">Salaries</span></a></li>
             </ul>
         </div>
         <div class="content">
@@ -31,13 +33,13 @@
     <div class="form-container">
         <div class="label-container">
             <label for="departement-id">Departement ID:</label>
-            <input type="text" id="departement-id" name="departement-id" readonly>
+            <input type="text" id="departement-id" name="departement-id" readonly >
         </div>
 
         
         <div class="label-container">
         <label for="department">Departement:</label>
-        <input type="text" id="department" name="department">
+        <input type="text" id="department" name="department" placeholder="Entrer department">
       
         </div>
         

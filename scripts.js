@@ -16,3 +16,14 @@ function modifyForm2(id, department) {
   document.getElementById('department').value = department;
 
 }
+function modifyForm3(id, nom,salaire,date) {
+  console.log("appel modifyForm with:", id);
+
+  document.getElementById('salary-id').value = id;
+  
+  document.getElementById('Employe').value = nom;
+  document.getElementById('salaire').value = salaire;
+  document.getElementById('date').value = date;
+
+
+}
