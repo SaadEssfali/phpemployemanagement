@@ -42,4 +42,38 @@
                     }
 
                     // Close the database connection
-                    mysqli_close($connexion);} ?>
+                    mysqli_close($connexion);}
+                    
+                    
+                    function tabledata1(){
+                        global $connexion;
+                        $sql = "SELECT  department_name, department_id FROM  departments ";
+                        $result = mysqli_query($connexion, $sql);
+                        
+                        if (mysqli_num_rows($result) > 0) {
+                            // Output data of each row
+                            while ($row = mysqli_fetch_assoc($result)) {
+                              
+                                $departmentName = isset($row['department_name']) ? $row['department_name'] : 'N/A';
+                               
+                                $departmentId = $row['department_id'];
+                        
+                                $html = sprintf("<tr>
+                                    <td>%s</td>
+                                    <td>%s</td>
+                                    <td><button onclick=\"modifyForm2(%d, '%s')\" style='background-color: green; color: white; padding: 5px 10px; border: none; cursor: pointer; border-radius: 4px;'>Modify</button></td>
+                                    <td><a href=\"\" style='background-color: red; color: white; padding: 5px 10px; text-decoration: none; border-radius: 4px;'>Supprimer</a></td>
+                                </tr>",
+                               $departmentId, $departmentName,$departmentId, $departmentName);
+                        
+                                echo $html;
+                            }
+                    }
+                    else {
+                        echo "<tr><td colspan='5'>No data found</td></tr>";
+                    }
+
+                    // Close the database connection
+                    mysqli_close($connexion);}
+                    
+                    ?>

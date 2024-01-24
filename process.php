@@ -6,7 +6,7 @@ $firstname = $_GET['first-name'];
 $last_name = $_GET['last-name'];
 $email = $_GET['email'];
 $department = $_GET['department'];
-$position = $_GET['Position'];
+$position = $_GET['position'];
 
 
 

@@ -8,3 +8,11 @@ function modifyForm(id, firstname, lastname, email, departmentid, position) {
   document.getElementById('department').value = departmentid;
   document.getElementById('position').value = position;
 }
+function modifyForm2(id, department) {
+  console.log("appel modifyForm with:", id, department);
+
+  document.getElementById('departement-id').value = id;
+  
+  document.getElementById('department').value = department;
+
+}
