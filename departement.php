@@ -20,7 +20,7 @@
             <input type="checkbox" id="menu-toggle" class="menu-toggle">
             <ul>
                 <li><a href="main.php"><i class="fas fa-home"></i><span class="menu-text">Dashboard</span></a></li>
-                <li><a href="#"><i class="fas fa-users"></i><span class="menu-text">Employees</span></a></li>
+                <li><a href="Employemanagement.php"><i class="fas fa-users"></i><span class="menu-text">Employees</span></a></li>
                 <li><a href="departement.php"><i class="fas fa-building"></i><span class="menu-text">Departments</span></a></li>
                 <li><a href="#"><i class="fas fa-money-bill"></i><span class="menu-text">Salaries</span></a></li>
             </ul>

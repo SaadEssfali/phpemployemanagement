@@ -1,5 +1,6 @@
 <?php include("Connexion.php");
         include("process.php");
+        include("departementprocess.php");
                     // Assuming you already have a valid database connection
 
                     // SQL query to retrieve employee data
@@ -28,7 +29,7 @@
                                     <td>%s</td>
                                     <td>%s</td>
                                     <td><button onclick=\"modifyForm(%d, '%s', '%s', '%s', '%d', '%s')\" style='background-color: green; color: white; padding: 5px 10px; border: none; cursor: pointer; border-radius: 4px;'>Modify</button></td>
-                                    <td><a href=\"process.php?action=deleteRecord&id=%s\" style='background-color: red; color: white; padding: 5px 10px; text-decoration: none; border-radius: 4px;'>Supprimer</a></td>
+                                    <td><a href=\"process.php?action=deleteRecordepartementt&id=%s\" style='background-color: red; color: white; padding: 5px 10px; text-decoration: none; border-radius: 4px;'>Supprimer</a></td>
                                 </tr>",
                                     $employeeId, $firstName, $lastName, $email,
                                     $departmentName, $positionName,
@@ -61,10 +62,10 @@
                                 $html = sprintf("<tr>
                                     <td>%s</td>
                                     <td>%s</td>
-                                    <td><button onclick=\"modifyForm2(%d, '%s')\" style='background-color: green; color: white; padding: 5px 10px; border: none; cursor: pointer; border-radius: 4px;'>Modify</button></td>
-                                    <td><a href=\"\" style='background-color: red; color: white; padding: 5px 10px; text-decoration: none; border-radius: 4px;'>Supprimer</a></td>
+                                    <td><button onclick=\"modifyForm2(%d, '%s')\"  style='background-color: green; color: white; padding: 5px 10px; border: none; cursor: pointer; border-radius: 4px;'>Modify</button></td>
+                                    <td><a href=\"departementprocess.php?action=delete&id=%s\" style='background-color: red; color: white; padding: 5px 10px; text-decoration: none; border-radius: 4px;'>Supprimer</a></td>
                                 </tr>",
-                               $departmentId, $departmentName,$departmentId, $departmentName);
+                               $departmentId, $departmentName,$departmentId, $departmentName,$departmentId);
                         
                                 echo $html;
                             }
