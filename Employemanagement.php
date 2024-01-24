@@ -49,6 +49,10 @@
             <input type="email" id="email" name="email" placeholder="Enter email">
         </div>
         <div class="label-container">
+            <label for="Position">Position:</label>
+            <input type="text" id="position" name="position" placeholder="Enter position">
+        </div>
+        <div class="label-container">
         <label for="department">Departement:</label>
         <select id="department" name="department">
        <?php include("affichagedepart.php");
@@ -56,6 +60,7 @@
         ?>
     </select>
         </div>
+        
         <!-- Add more input fields for other user information -->
 
         <div class="button-container">
@@ -75,7 +80,7 @@
                         <th>last_name</th>
                         <th>email</th>
                         <th>department_id</th>
-                        <th>position_id</th>
+                        <th>position</th>
                         <th></th>
                         <th></th>
                     </tr>

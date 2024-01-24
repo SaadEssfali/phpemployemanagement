@@ -6,40 +6,36 @@
 
                     function tabledata(){
                         global $connexion;
-                    $sql = "SELECT employee_id, email, first_name, last_name, department_name, d.department_id,position_name FROM employees e LEFT JOIN departments d ON e.department_id=d.department_id LEFT JOIN positions p ON e.position_id=p.position_id";
-
-                    $result = mysqli_query($connexion, $sql);
-
-                   
-                    if (mysqli_num_rows($result) > 0) {
-                        // Output data of each row
-                        while ($row = mysqli_fetch_assoc($result)) {
-                            $employeeId = $row['employee_id'];
-                            $firstName = $row['first_name'];
-                            $lastName = $row['last_name'];
-                            $email = $row['email'];
-                            $departmentName = isset($row['department_name']) ?$row['department_name']: 'N/A'; 
-                            $positionName = isset($row['position_name']) ?$row['position_name']: 'N/A';
-                            $departmentId = $row['department_id']; 
-                    
-                            $html = sprintf("<tr>
-                            <td>%s</td>
-                            <td>%s</td>
-                            <td>%s</td>
-                            <td>%s</td>
-                            <td>%s</td>
-                            <td>%s</td>
-                            <td><button onclick=\"modifyForm(%d, '%s', '%s', '%s', '%d')\" style='background-color: green; color: white; padding: 5px 10px; border: none; cursor: pointer; border-radius: 4px;'>Modify</button></td>
-                            <td><a href=\"process.php?action=deleteRecord&id=%s\" style='background-color: red; color: white; padding: 5px 10px; text-decoration: none; border-radius: 4px;'>Supprimer</a></td>
-                        </tr>",
-                        $employeeId, $firstName, $lastName, $email,
-                        $departmentName, $positionName,
-                        $employeeId, $firstName, $lastName, $email,$departmentId , $employeeId);
+                        $sql = "SELECT employee_id, email, first_name, last_name, department_name, d.department_id, position FROM employees e LEFT JOIN departments d ON e.department_id=d.department_id";
+                        $result = mysqli_query($connexion, $sql);
                         
-                        echo $html;
+                        if (mysqli_num_rows($result) > 0) {
+                            // Output data of each row
+                            while ($row = mysqli_fetch_assoc($result)) {
+                                $employeeId = $row['employee_id'];
+                                $firstName = $row['first_name'];
+                                $lastName = $row['last_name'];
+                                $email = $row['email'];
+                                $departmentName = isset($row['department_name']) ? $row['department_name'] : 'N/A';
+                                $positionName = isset($row['position']) ? $row['position'] : 'N/A';
+                                $departmentId = $row['department_id'];
                         
-
-                        }
+                                $html = sprintf("<tr>
+                                    <td>%s</td>
+                                    <td>%s</td>
+                                    <td>%s</td>
+                                    <td>%s</td>
+                                    <td>%s</td>
+                                    <td>%s</td>
+                                    <td><button onclick=\"modifyForm(%d, '%s', '%s', '%s', '%d', '%s')\" style='background-color: green; color: white; padding: 5px 10px; border: none; cursor: pointer; border-radius: 4px;'>Modify</button></td>
+                                    <td><a href=\"process.php?action=deleteRecord&id=%s\" style='background-color: red; color: white; padding: 5px 10px; text-decoration: none; border-radius: 4px;'>Supprimer</a></td>
+                                </tr>",
+                                    $employeeId, $firstName, $lastName, $email,
+                                    $departmentName, $positionName,
+                                    $employeeId, $firstName, $lastName, $email, $departmentId, $positionName, $employeeId);
+                        
+                                echo $html;
+                            }
                     }
                     else {
                         echo "<tr><td colspan='5'>No data found</td></tr>";
