@@ -29,7 +29,7 @@
                                     <td>%s</td>
                                     <td>%s</td>
                                     <td><button onclick=\"modifyForm(%d, '%s', '%s', '%s', '%d', '%s')\" style='background-color: green; color: white; padding: 5px 10px; border: none; cursor: pointer; border-radius: 4px;'>Modify</button></td>
-                                    <td><a href=\"process.php?action=deleteRecordepartementt&id=%s\" style='background-color: red; color: white; padding: 5px 10px; text-decoration: none; border-radius: 4px;'>Supprimer</a></td>
+                                    <td><a href=\"process.php?action=deleteRecord&id=%s\" style='background-color: red; color: white; padding: 5px 10px; text-decoration: none; border-radius: 4px;'>Supprimer</a></td>
                                 </tr>",
                                     $employeeId, $firstName, $lastName, $email,
                                     $departmentName, $positionName,
