@@ -17,7 +17,7 @@ if ($employeid != null) {
     $query2 = "UPDATE employees SET first_name='$firstname', last_name='$last_name', email='$email', department_id='$department',position='$position' WHERE employee_id=$employeid";
     $query2_success = mysqli_query($connexion, $query2);
 } else {
-    $query1 = "INSERT INTO employees (first_name, last_name, email, department_id) VALUES ('$firstname', '$last_name', '$email', '$department','$position')";
+    $query1 = "INSERT INTO employees (first_name, last_name, email, department_id,position) VALUES ('$firstname', '$last_name', '$email', '$department','$position')";
     $query1_success = mysqli_query($connexion, $query1);
   
 }
